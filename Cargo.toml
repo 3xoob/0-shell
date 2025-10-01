@@ -1,0 +1,12 @@
+[package]
+name = "zero"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+nix = { version = "0.30", features = ["process", "signal"] }
+rustyline = "17.0.1"
+clap = { version = "4.0", features = ["derive"] }
+users = "0.11"
+chrono = { version = "0.4", features = ["serde"] }
+ansi_term = "0.12"

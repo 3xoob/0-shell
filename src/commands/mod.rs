@@ -1,0 +1,14 @@
+pub mod cd;
+pub mod pwd;
+pub mod echo;
+pub mod ls;
+pub mod cat;
+pub mod cp;
+pub mod mv;
+pub mod rm;
+pub mod mkdir;
+pub mod clear;
+pub mod exit;
+pub mod history;
+pub mod help;
+pub mod date;
